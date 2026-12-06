@@ -14,9 +14,9 @@ At the same time, the connections associated with ribbon switching in the signal
 
 ![hardware v1_1 pcb modification](pcb_cor1.jpg)
 
-Rysunki pokazują w jaki sposób należy zmodyfikować płytkę PCB w wersji 1_1 aby dopasować ją do idei rozwiązania.
+Rysunki pokazują w jaki sposób należy zmodyfikować płytkę PCB w wersji 1_1 aby dopasować ją do idei rozwiązania. W tej wersji oprogramowania zwory J3-J5 należy połaczyć zgodnie ze schematem F0x2.
 
-The drawings show how the version 1_1 PCB should be modified to align with the proposed solution concept.
+The drawings show how the version 1_1 PCB should be modified to align with the proposed solution concept. In this software version, jumpers J3–J5 must be connected according to the F0x2 schematic.
 
 ![solution idea - option](tayl7486f1.jpg)
 
